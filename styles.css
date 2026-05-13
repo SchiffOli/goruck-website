@@ -1006,6 +1006,7 @@ ul { list-style: none; }
   color: var(--cream);
   opacity: 0.8;
   margin-bottom: 12px;
+  display: block;
 }
 
 .tribe-heading {

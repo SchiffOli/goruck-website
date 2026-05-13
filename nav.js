@@ -77,14 +77,16 @@
       title: 'Men',
       groups: [
         { label: 'Apparel', links: ['Tops', 'Bottoms', 'Outerwear', 'Headwear'] },
-        { label: 'Shop', links: ['New Arrivals', 'Bestsellers', 'USA Built'] },
+        { label: '★ Bestsellers', links: ['New Arrivals', 'Training Shorts', 'Tac Hat', 'Performance Tee'] },
+        { label: '🇺🇸 USA Built', links: ['USA Performance Tee', 'USA Training Shorts', 'USA Tac Hat'] },
       ]
     },
     'women': {
       title: 'Women',
       groups: [
         { label: 'Apparel', links: ['Tops', 'Bottoms', 'Outerwear', 'Headwear'] },
-        { label: 'Shop', links: ['New Arrivals', 'Bestsellers'] },
+        { label: '★ Bestsellers', links: ['New Arrivals', 'Spy Ruck', 'Training Shorts', 'Performance Tee'] },
+        { label: '🇺🇸 USA Built', links: ['USA Performance Tee', 'USA Training Shorts'] },
       ]
     },
     'footwear': {
@@ -92,7 +94,9 @@
       groups: [
         { label: 'Boots', links: ['Rucking Boots', 'Safety Boots'] },
         { label: 'Shoes', links: ['Rucking Shoes', 'Trainers', 'Runners'] },
-        { label: 'Shop', links: ['Wool Socks', 'New Arrivals'] },
+        { label: 'Accessories', links: ['Wool Socks'] },
+        { label: '★ Bestsellers', links: ['New Arrivals', 'Mackall Shoe', 'MACV-1 Boots'] },
+        { label: '🇺🇸 USA Built', links: ['MACV-1 USA', 'Ballistic Trainers'] },
       ]
     },
     'events': {
