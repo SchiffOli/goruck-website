@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GORUCK — Built for Those Who Do</title>
+  <meta name="description" content="GORUCK makes the world's best rucksacks, training gear, and apparel. Built for rucking — walking with weight — and everything life demands.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ====================================================
+       ANNOUNCEMENT BAR
+       ==================================================== -->
+  <div class="announce-bar" role="banner" aria-label="Promotion">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V22H4V12"/><path d="M22 7H2v5h20V7z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+    Free USA Shipping for GORUCK Tribe Members &nbsp;|&nbsp;
+    <a href="#">Join the Tribe</a>
+    &nbsp;&mdash;&nbsp; Earn a Monthly Patch + Exclusive Member Deals
+  </div>
+
+  <!-- ====================================================
+       SITE HEADER
+       ==================================================== -->
+  <header class="site-header" role="banner">
+
+    <!-- Top bar: hamburger (mobile only) | logo | icons -->
+    <div class="nav-bar">
+
+      <!-- LEFT: hamburger on mobile, empty on desktop -->
+      <div class="nav-left">
+        <button class="nav-icon-btn hamburger-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- CENTER: Logo -->
+      <div class="nav-logo">
+        <a href="index.html" aria-label="GORUCK Home">
+          <span class="nav-logo-text">GORUCK</span>
+        </a>
+      </div>
+
+      <!-- RIGHT: Search, Account, Cart -->
+      <div class="nav-right">
+        <button class="nav-icon-btn" aria-label="Search">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+        <button class="nav-icon-btn" aria-label="My Account">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </button>
+        <button class="nav-icon-btn" aria-label="Cart (0 items)">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ================================================
+         DESKTOP NAV MENU ROW
+         ================================================ -->
+    <nav class="nav-menu-row" aria-label="Main navigation">
+
+      <!-- Rucks & Gear -->
+      <div class="nav-item" data-menu="rucks-gear">
+        <button aria-haspopup="true" aria-expanded="false">
+          Rucks &amp; Gear
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-menu" role="region" aria-label="Rucks &amp; Gear submenu">
+          <div class="mega-menu-inner">
+            <div class="mega-col">
+              <div class="mega-col-heading">Training Rucks &amp; Vests</div>
+              <ul>
+                <li><a href="#">Rucker</a></li>
+                <li><a href="#">Spy Ruck</a></li>
+                <li><a href="#">Basic Rucker</a></li>
+                <li><a href="#">Rucking Weight Vest</a></li>
+                <li><a href="#">Ruck Plate Carrier</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <div class="mega-col-heading">Travel Rucksacks</div>
+              <ul>
+                <li><a href="#">GR1</a></li>
+                <li><a href="#">GR2</a></li>
+                <li><a href="#">GR3</a></li>
+                <li><a href="#">Packable Bullet Ruck</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <div class="mega-col-heading">Shop By</div>
+              <ul>
+                <li><a href="#">Ruck Plates</a></li>
+                <li><a href="#">Sand Training</a></li>
+                <li><a href="#">Accessories</a></li>
+              </ul>
+            </div>
+            <div class="mega-divider"></div>
+            <div class="mega-col mega-highlight">
+              <div class="mega-col-heading">&#9733; Bestsellers</div>
+              <ul>
+                <li><a href="#">Rucker 5.0</a></li>
+                <li><a href="#">GR1</a></li>
+                <li><a href="#">Ruck Plates</a></li>
+                <li><a href="#">Basic Rucker</a></li>
+              </ul>
+            </div>
+            <div class="mega-col mega-highlight">
+              <div class="mega-col-heading">&#127482;&#127480; USA Built</div>
+              <ul>
+                <li><a href="#">GR1 USA</a></li>
+                <li><a href="#">GR2 USA</a></li>
+                <li><a href="#">Kit Bag USA</a></li>
+                <li><a href="#">Rucker USA</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Men -->
+      <div class="nav-item" data-menu="men">
+        <button aria-haspopup="true" aria-expanded="false">
+          Men
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-menu" role="region" aria-label="Men submenu">
+          <div class="mega-menu-inner">
+            <div class="mega-col">
+              <div class="mega-col-heading">Apparel</div>
+              <ul>
+                <li><a href="#">Tops</a></li>
+                <li><a href="#">Bottoms</a></li>
+                <li><a href="#">Outerwear</a></li>
+                <li><a href="#">Headwear</a></li>
+              </ul>
+            </div>
+            <div class="mega-divider"></div>
+            <div class="mega-col mega-highlight">
+              <div class="mega-col-heading">&#9733; Bestsellers</div>
+              <ul>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Bestsellers</a></li>
+                <li><a href="#">USA Built</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Women -->
+      <div class="nav-item" data-menu="women">
+        <button aria-haspopup="true" aria-expanded="false">
+          Women
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-menu" role="region" aria-label="Women submenu">
+          <div class="mega-menu-inner">
+            <div class="mega-col">
+              <div class="mega-col-heading">Apparel</div>
+              <ul>
+                <li><a href="#">Tops</a></li>
+                <li><a href="#">Bottoms</a></li>
+                <li><a href="#">Outerwear</a></li>
+                <li><a href="#">Headwear</a></li>
+              </ul>
+            </div>
+            <div class="mega-divider"></div>
+            <div class="mega-col mega-highlight">
+              <div class="mega-col-heading">&#9733; Bestsellers</div>
+              <ul>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Bestsellers</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footwear -->
+      <div class="nav-item" data-menu="footwear">
+        <button aria-haspopup="true" aria-expanded="false">
+          Footwear
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-menu" role="region" aria-label="Footwear submenu">
+          <div class="mega-menu-inner">
+            <div class="mega-col">
+              <div class="mega-col-heading">Boots</div>
+              <ul>
+                <li><a href="#">Rucking Boots</a></li>
+                <li><a href="#">Safety Boots</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <div class="mega-col-heading">Shoes</div>
+              <ul>
+                <li><a href="#">Rucking Shoes</a></li>
+                <li><a href="#">Trainers</a></li>
+                <li><a href="#">Runners</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <div class="mega-col-heading">Accessories</div>
+              <ul>
+                <li><a href="#">Wool Socks</a></li>
+                <li><a href="#">New Arrivals</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- New -->
+      <div class="nav-item">
+        <a href="#">New</a>
+      </div>
+
+      <!-- Events -->
+      <div class="nav-item" data-menu="events">
+        <button aria-haspopup="true" aria-expanded="false">
+          Events
+          <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mega-menu" role="region" aria-label="Events submenu">
+          <div class="mega-menu-inner">
+            <div class="mega-col">
+              <div class="mega-col-heading">Events</div>
+              <ul>
+                <li><a href="#">Find an Event</a></li>
+                <li><a href="#">About GORUCK Events</a></li>
+                <li><a href="#">Anti-Virtual Challenges</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Us -->
+      <div class="nav-item">
+        <a href="about.html">About Us</a>
+      </div>
+
+      <!-- Deals -->
+      <div class="nav-item">
+        <a href="#" style="color: #e5a000;">Deals</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- ====================================================
+       MOBILE OVERLAY + DRAWER
+       ==================================================== -->
+  <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-panels">
+
+      <!-- Panel 1: Main menu -->
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <span class="drawer-header-title">GORUCK</span>
+          <button class="drawer-close-btn" aria-label="Close menu">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <ul class="drawer-nav-list">
+          <li>
+            <button data-submenu="rucks-gear">
+              Rucks &amp; Gear
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </li>
+          <li>
+            <button data-submenu="men">
+              Men
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </li>
+          <li>
+            <button data-submenu="women">
+              Women
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </li>
+          <li>
+            <button data-submenu="footwear">
+              Footwear
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </li>
+          <li><a href="#">New</a></li>
+          <li>
+            <button data-submenu="events">
+              Events
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#" style="color:#e5a000; font-weight:700;">Deals</a></li>
+        </ul>
+      </div>
+
+      <!-- Panel 2: Sub-menu (populated by JS) -->
+      <div class="drawer-panel">
+        <button class="drawer-back-btn" aria-label="Back to main menu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          Back
+        </button>
+        <div class="drawer-sub-title"></div>
+        <ul class="drawer-sub-list"></ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ====================================================
+       MAIN CONTENT
+       ==================================================== -->
+  <main id="main-content">
+
+    <!-- ================================================
+         HERO — Rucker 5.0
+         ================================================ -->
+    <section class="hero" aria-label="Hero: Rucker 5.0">
+      <!-- Background image (SVG placeholder styled to match brand) -->
+      <div class="hero-media" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d3528 40%, #3a4535 100%); display:flex; align-items:center; justify-content:flex-end; padding-right:10%;">
+        <!-- Stylized product silhouette placeholder -->
+        <svg width="380" height="480" viewBox="0 0 380 480" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.25; margin-top:40px;">
+          <rect x="80" y="40" width="220" height="300" rx="18" fill="#6b7a5e"/>
+          <rect x="100" y="60" width="180" height="40" rx="8" fill="#4a5240"/>
+          <rect x="60" y="80" width="20" height="180" rx="10" fill="#4a5240"/>
+          <rect x="300" y="80" width="20" height="180" rx="10" fill="#4a5240"/>
+          <rect x="120" y="340" width="60" height="100" rx="8" fill="#4a5240"/>
+          <rect x="200" y="340" width="60" height="100" rx="8" fill="#4a5240"/>
+          <rect x="100" y="110" width="180" height="180" rx="6" fill="#3a4535" stroke="#6b7a5e" stroke-width="2"/>
+          <line x1="110" y1="150" x2="270" y2="150" stroke="#6b7a5e" stroke-width="1.5"/>
+          <line x1="110" y1="190" x2="270" y2="190" stroke="#6b7a5e" stroke-width="1.5"/>
+          <line x1="110" y1="230" x2="270" y2="230" stroke="#6b7a5e" stroke-width="1.5"/>
+        </svg>
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Rucker 5.0 &mdash; The Standard</p>
+        <h1 class="hero-headline">Still<br>Without<br>Equal</h1>
+        <p class="hero-subline">The Rucker 5.0</p>
+        <p class="hero-body">
+          Five generations of rucking feedback built into one pack. The most battle-tested training ruck on earth — refined again.
+        </p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="#" class="btn btn-primary">Shop Rucker 5.0</a>
+          <a href="#" class="btn btn-outline">What is Rucking?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         NEW TO RUCKING? INTRO STRIP
+         ================================================ -->
+    <section class="intro-strip" aria-label="New to Rucking">
+      <div class="intro-strip-inner">
+
+        <!-- LEFT: explanation -->
+        <div class="intro-left">
+          <span class="intro-tag">Start Here</span>
+          <h2 class="intro-heading">New to Rucking?</h2>
+          <p class="intro-body">
+            Rucking is simply walking with weight on your back. It's the most efficient workout you're not doing — burns 3× more calories than walking, builds functional strength, and is far easier on your joints than running.
+          </p>
+
+          <!-- Quick stat pills -->
+          <div class="intro-stats">
+            <div class="intro-stat">
+              <div class="intro-stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <span>3× calorie burn vs. walking</span>
+            </div>
+            <div class="intro-stat">
+              <div class="intro-stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </div>
+              <span>Low-impact on joints</span>
+            </div>
+            <div class="intro-stat">
+              <div class="intro-stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+              </div>
+              <span>Builds muscle &amp; community</span>
+            </div>
+          </div>
+
+          <a href="about.html#what-is-rucking" class="btn btn-outline-olive">Learn More About Rucking</a>
+        </div>
+
+        <!-- RIGHT: quick-shop category tiles -->
+        <div class="intro-right">
+          <a href="#" class="quick-tile" aria-label="Shop Rucks">
+            <div class="quick-tile-bg" style="background: linear-gradient(160deg, #2d3528 0%, #1a1f18 100%);">
+              <svg width="100%" height="100%" viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.4; position:absolute; inset:0;">
+                <rect x="40" y="20" width="120" height="180" rx="12" fill="#6b7a5e"/>
+                <rect x="50" y="30" width="100" height="25" rx="6" fill="#4a5240"/>
+                <rect x="25" y="50" width="12" height="110" rx="6" fill="#4a5240"/>
+                <rect x="163" y="50" width="12" height="110" rx="6" fill="#4a5240"/>
+                <rect x="55" y="65" width="90" height="110" rx="4" fill="#3a4535"/>
+                <line x1="65" y1="95" x2="145" y2="95" stroke="#6b7a5e" stroke-width="1.5"/>
+                <line x1="65" y1="130" x2="145" y2="130" stroke="#6b7a5e" stroke-width="1.5"/>
+                <rect x="65" y="200" width="30" height="60" rx="6" fill="#4a5240"/>
+                <rect x="105" y="200" width="30" height="60" rx="6" fill="#4a5240"/>
+              </svg>
+            </div>
+            <div class="quick-tile-overlay"></div>
+            <div class="quick-tile-content">
+              <div class="quick-tile-label">Rucks</div>
+              <div class="quick-tile-cta">
+                Shop Now
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="quick-tile" aria-label="Shop Apparel">
+            <div class="quick-tile-bg" style="background: linear-gradient(160deg, #1e2420 0%, #12180f 100%);">
+              <svg width="100%" height="100%" viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.35; position:absolute; inset:0;">
+                <path d="M70 40 L30 80 L55 95 L55 220 L145 220 L145 95 L170 80 L130 40 L115 60 Q100 70 85 60 Z" fill="#6b7a5e"/>
+                <path d="M85 60 Q100 70 115 60 L115 90 Q100 100 85 90 Z" fill="#4a5240"/>
+              </svg>
+            </div>
+            <div class="quick-tile-overlay"></div>
+            <div class="quick-tile-content">
+              <div class="quick-tile-label">Apparel</div>
+              <div class="quick-tile-cta">
+                Shop Now
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+            </div>
+          </a>
+
+          <a href="#" class="quick-tile" aria-label="Shop Footwear">
+            <div class="quick-tile-bg" style="background: linear-gradient(160deg, #252820 0%, #161810 100%);">
+              <svg width="100%" height="100%" viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.35; position:absolute; inset:0;">
+                <path d="M20 160 Q40 120 80 110 L130 100 Q160 98 175 120 L180 155 Q182 175 170 178 L25 180 Q18 175 20 160 Z" fill="#6b7a5e"/>
+                <rect x="25" y="178" width="148" height="18" rx="4" fill="#4a5240"/>
+                <path d="M80 110 L85 65 Q87 50 100 48 L115 48 Q125 50 128 65 L130 100" fill="#5a6850"/>
+              </svg>
+            </div>
+            <div class="quick-tile-overlay"></div>
+            <div class="quick-tile-content">
+              <div class="quick-tile-label">Footwear</div>
+              <div class="quick-tile-cta">
+                Shop Now
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================================================
+         NEW & BACK IN STOCK
+         ================================================ -->
+    <section class="section" aria-labelledby="new-stock-heading">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="new-stock-heading">New &amp; Back in Stock</h2>
+          <p class="section-subtitle">Just dropped — don't sleep on these</p>
+        </div>
+        <a href="#" class="section-link">
+          View All New
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="product-grid product-grid-5">
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:220px;">
+            <span class="product-badge badge-new">New</span>
+            <svg width="100" height="120" viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <rect x="20" y="10" width="60" height="80" rx="6" fill="#6b7a5e"/>
+              <rect x="10" y="25" width="8" height="50" rx="4" fill="#4a5240"/>
+              <rect x="82" y="25" width="8" height="50" rx="4" fill="#4a5240"/>
+              <rect x="25" y="90" width="20" height="25" rx="4" fill="#4a5240"/>
+              <rect x="55" y="90" width="20" height="25" rx="4" fill="#4a5240"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Rucker 5.0</div>
+            <div class="product-desc">The benchmark training ruck — gen 5</div>
+            <div class="product-price-row">
+              <span class="product-price">$265.00</span>
+            </div>
+            <div class="product-colors">
+              <div class="color-dot" style="background:#1a1a1a;" title="Black"></div>
+              <div class="color-dot" style="background:#4a5240;" title="Ranger Green"></div>
+              <div class="color-dot" style="background:#8a7a6a;" title="Coyote Brown"></div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:220px;">
+            <span class="product-badge badge-new">New</span>
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <rect x="10" y="5" width="60" height="85" rx="8" fill="#6b7a5e"/>
+              <rect x="20" y="15" width="40" height="12" rx="4" fill="#4a5240"/>
+              <rect x="18" y="35" width="44" height="44" rx="3" fill="#3a4535"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">M26 Ruck</div>
+            <div class="product-desc">Q4 2026 Preorder — Limited run</div>
+            <div class="product-price-row">
+              <span class="product-price">From $185.00</span>
+            </div>
+            <div style="margin-top:6px;">
+              <span class="product-badge badge-preorder" style="position:static; display:inline-block;">Preorder</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:220px;">
+            <span class="product-badge badge-new">Restocked</span>
+            <svg width="90" height="60" viewBox="0 0 90 60" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <path d="M5 38 Q20 15 45 12 L65 11 Q78 11 82 28 L85 38 Q87 48 78 50 L7 51 Q3 48 5 38Z" fill="#6b7a5e"/>
+              <rect x="7" y="50" width="74" height="8" rx="3" fill="#4a5240"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">RPC 3.0 Bundle</div>
+            <div class="product-desc">RPC 3.0 + 10lb Sand Plate</div>
+            <div class="product-price-row">
+              <span class="product-price">$135.00</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:220px;">
+            <span class="product-badge badge-new">New</span>
+            <svg width="70" height="90" viewBox="0 0 70 90" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <rect x="10" y="5" width="50" height="70" rx="5" fill="#6b7a5e"/>
+              <rect x="15" y="75" width="40" height="12" rx="3" fill="#4a5240"/>
+              <line x1="10" y1="30" x2="60" y2="30" stroke="#4a5240" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Shooting Mat</div>
+            <div class="product-desc">Durable padded shooting platform</div>
+            <div class="product-price-row">
+              <span class="product-price">$195.00</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:220px;">
+            <svg width="60" height="80" viewBox="0 0 60 80" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <rect x="5" y="5" width="50" height="70" rx="4" fill="#6b7a5e"/>
+              <line x1="5" y1="25" x2="55" y2="25" stroke="#4a5240" stroke-width="2"/>
+              <line x1="5" y1="45" x2="55" y2="45" stroke="#4a5240" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Rifle Case Bundle</div>
+            <div class="product-desc">MOLLE-compatible tactical carry</div>
+            <div class="product-price-row">
+              <span class="product-price">$295.00</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ================================================
+         SHOP BY CATEGORY STRIP
+         ================================================ -->
+    <section class="cat-strip" aria-label="Shop by Category">
+
+      <a href="#" class="cat-tile" aria-label="Training Rucksacks">
+        <div class="cat-tile-bg" style="background: linear-gradient(160deg,#2d3a28 0%,#1a1f18 100%);"></div>
+        <div class="cat-tile-overlay"></div>
+        <div class="cat-tile-content">
+          <div class="cat-tile-label">Training Rucks</div>
+          <span class="cat-tile-btn">Shop Now</span>
+        </div>
+      </a>
+
+      <a href="#" class="cat-tile" aria-label="Travel Rucksacks">
+        <div class="cat-tile-bg" style="background: linear-gradient(160deg,#1e2420 0%,#12180f 100%);"></div>
+        <div class="cat-tile-overlay"></div>
+        <div class="cat-tile-content">
+          <div class="cat-tile-label">Travel Rucks</div>
+          <span class="cat-tile-btn">Shop Now</span>
+        </div>
+      </a>
+
+      <a href="#" class="cat-tile" aria-label="Footwear">
+        <div class="cat-tile-bg" style="background: linear-gradient(160deg,#252820 0%,#161810 100%);"></div>
+        <div class="cat-tile-overlay"></div>
+        <div class="cat-tile-content">
+          <div class="cat-tile-label">Footwear</div>
+          <span class="cat-tile-btn">Shop Now</span>
+        </div>
+      </a>
+
+      <a href="#" class="cat-tile" aria-label="Men's Apparel">
+        <div class="cat-tile-bg" style="background: linear-gradient(160deg,#20251e 0%,#141a12 100%);"></div>
+        <div class="cat-tile-overlay"></div>
+        <div class="cat-tile-content">
+          <div class="cat-tile-label">Men's</div>
+          <span class="cat-tile-btn">Shop Now</span>
+        </div>
+      </a>
+
+      <a href="#" class="cat-tile" aria-label="Women's Apparel">
+        <div class="cat-tile-bg" style="background: linear-gradient(160deg,#1e2018 0%,#101208 100%);"></div>
+        <div class="cat-tile-overlay"></div>
+        <div class="cat-tile-content">
+          <div class="cat-tile-label">Women's</div>
+          <span class="cat-tile-btn">Shop Now</span>
+        </div>
+      </a>
+
+    </section>
+
+    <!-- ================================================
+         GEAR FOR RUCKING & TRAINING
+         ================================================ -->
+    <section class="section" aria-labelledby="gear-heading">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="gear-heading">Gear for Rucking &amp; Training</h2>
+          <p class="section-subtitle">Built to be beaten down</p>
+        </div>
+        <a href="#" class="section-link">
+          All Rucks &amp; Gear
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="product-grid product-grid-4">
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:260px;">
+            <span class="product-badge badge-usa">&#127482;&#127480; USA</span>
+            <svg width="100" height="130" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <rect x="20" y="10" width="60" height="90" rx="8" fill="#6b7a5e"/>
+              <rect x="10" y="28" width="10" height="60" rx="5" fill="#4a5240"/>
+              <rect x="80" y="28" width="10" height="60" rx="5" fill="#4a5240"/>
+              <rect x="25" y="100" width="22" height="28" rx="5" fill="#4a5240"/>
+              <rect x="53" y="100" width="22" height="28" rx="5" fill="#4a5240"/>
+              <rect x="25" y="20" width="50" height="15" rx="5" fill="#4a5240"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">GR1</div>
+            <div class="product-desc">21L — The original GORUCK rucksack</div>
+            <div class="product-price-row">
+              <span class="product-price">$395.00</span>
+            </div>
+            <div class="product-colors">
+              <div class="color-dot" style="background:#1a1a1a;" title="Black"></div>
+              <div class="color-dot" style="background:#4a5240;" title="Ranger Green"></div>
+              <div class="color-dot" style="background:#6b5a4a;" title="Multicam"></div>
+              <div class="color-dot" style="background:#2a3a5a;" title="Navy"></div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:260px;">
+            <svg width="100" height="130" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <rect x="15" y="8" width="70" height="100" rx="8" fill="#6b7a5e"/>
+              <rect x="8" y="25" width="10" height="70" rx="5" fill="#4a5240"/>
+              <rect x="82" y="25" width="10" height="70" rx="5" fill="#4a5240"/>
+              <rect x="25" y="108" width="22" height="22" rx="5" fill="#4a5240"/>
+              <rect x="53" y="108" width="22" height="22" rx="5" fill="#4a5240"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">GR2</div>
+            <div class="product-desc">26L — For the long haul</div>
+            <div class="product-price-row">
+              <span class="product-price">From $375.00</span>
+            </div>
+            <div class="product-colors">
+              <div class="color-dot" style="background:#1a1a1a;" title="Black"></div>
+              <div class="color-dot" style="background:#4a5240;" title="Ranger Green"></div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:260px;">
+            <svg width="90" height="120" viewBox="0 0 90 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <rect x="20" y="8" width="50" height="80" rx="6" fill="#6b7a5e"/>
+              <rect x="10" y="25" width="10" height="50" rx="5" fill="#4a5240"/>
+              <rect x="70" y="25" width="10" height="50" rx="5" fill="#4a5240"/>
+              <rect x="26" y="88" width="18" height="28" rx="4" fill="#4a5240"/>
+              <rect x="46" y="88" width="18" height="28" rx="4" fill="#4a5240"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Basic Rucker</div>
+            <div class="product-desc">Your first ruck — stripped down, built tough</div>
+            <div class="product-price-row">
+              <span class="product-price">From $120.00</span>
+            </div>
+            <div class="product-colors">
+              <div class="color-dot" style="background:#1a1a1a;" title="Black"></div>
+              <div class="color-dot" style="background:#4a5240;" title="Ranger Green"></div>
+              <div class="color-dot" style="background:#888;" title="Gray"></div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:260px;">
+            <span class="product-badge badge-new">Bestseller</span>
+            <svg width="85" height="50" viewBox="0 0 85 50" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <rect x="5" y="5" width="75" height="40" rx="6" fill="#6b7a5e"/>
+              <rect x="15" y="15" width="20" height="20" rx="3" fill="#4a5240"/>
+              <rect x="45" y="15" width="20" height="20" rx="3" fill="#4a5240"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Ruck Plates</div>
+            <div class="product-desc">Steel plates that fit all GORUCK rucks</div>
+            <div class="product-price-row">
+              <span class="product-price">From $59.00</span>
+            </div>
+            <div style="margin-top:6px; font-size:11px; color:var(--olive-pale); font-family:var(--font-main); letter-spacing:0.1em; text-transform:uppercase;">
+              20% off when you buy 3+
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ================================================
+         SCARS GUARANTEE PROMO BANNER
+         ================================================ -->
+    <div class="promo-banner" style="min-height:300px;" aria-label="SCARS Lifetime Guarantee">
+      <div class="promo-banner-bg" style="background: linear-gradient(135deg, #1a1f18 0%, #2d3528 50%, #3a4535 100%);"></div>
+      <div class="promo-banner-overlay"></div>
+      <div class="promo-banner-content">
+        <p class="promo-eyebrow">Built to Last Forever</p>
+        <h2 class="promo-heading">SCARS Lifetime Guarantee</h2>
+        <p class="promo-body">
+          Real people. Hands-on repairs. At GORUCK HQ in Jacksonville Beach, FL. If your gear breaks — ever — we'll fix it or replace it. No asterisks. No fine print.
+        </p>
+        <a href="about.html#scars" class="btn btn-outline">Learn About SCARS</a>
+      </div>
+    </div>
+
+    <!-- ================================================
+         WOMEN'S SECTION
+         ================================================ -->
+    <section class="section" aria-labelledby="womens-heading">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="womens-heading">Women's Gear</h2>
+          <p class="section-subtitle">Built for performance, not as an afterthought</p>
+        </div>
+        <a href="#" class="section-link">
+          All Women's
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="product-grid product-grid-4">
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:260px;">
+            <span class="product-badge badge-new">Women's</span>
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <ellipse cx="40" cy="35" rx="30" ry="30" fill="#6b7a5e"/>
+              <rect x="20" y="55" width="40" height="12" rx="6" fill="#4a5240"/>
+              <rect x="15" y="25" width="10" height="60" rx="5" fill="#4a5240"/>
+              <rect x="55" y="25" width="10" height="60" rx="5" fill="#4a5240"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Spy Ruck</div>
+            <div class="product-desc">Women's weighted training vest</div>
+            <div class="product-price-row">
+              <span class="product-price">From $79.00</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:260px;">
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <path d="M15 20 L5 40 L20 48 L20 90 L60 90 L60 48 L75 40 L65 20 L55 30 Q40 38 25 30 Z" fill="#6b7a5e"/>
+              <path d="M25 30 Q40 38 55 30 L55 50 Q40 58 25 50 Z" fill="#4a5240"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Women's Tops</div>
+            <div class="product-desc">Performance tees, tanks &amp; long sleeves</div>
+            <div class="product-price-row">
+              <span class="product-price">From $45.00</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:260px;">
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <path d="M15 5 L65 5 L70 50 L55 50 L55 95 L25 95 L25 50 L10 50 Z" fill="#6b7a5e"/>
+              <line x1="10" y1="50" x2="70" y2="50" stroke="#4a5240" stroke-width="3"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Women's Bottoms</div>
+            <div class="product-desc">Shorts, pants &amp; training leggings</div>
+            <div class="product-price-row">
+              <span class="product-price">From $65.00</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card">
+          <div class="product-card-img img-placeholder" style="min-height:260px;">
+            <span class="product-badge badge-new">New</span>
+            <svg width="80" height="100" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.3;">
+              <path d="M5 55 Q20 25 40 20 L55 22 Q70 25 75 55 L78 72 Q78 82 68 84 L10 84 Q4 80 5 55Z" fill="#6b7a5e"/>
+              <rect x="8" y="84" width="64" height="12" rx="4" fill="#4a5240"/>
+              <path d="M40 20 L40 55" stroke="#4a5240" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Rucking Weight Vest</div>
+            <div class="product-desc">Structured fit, women-specific design</div>
+            <div class="product-price-row">
+              <span class="product-price">$155.00</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ================================================
+         FOOTWEAR SECTION
+         ================================================ -->
+    <section class="section" style="background:var(--dark); padding-top:64px; padding-bottom:64px;" aria-labelledby="footwear-heading">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="footwear-heading">Footwear</h2>
+          <p class="section-subtitle">Built for miles, not miles away from a gym</p>
+        </div>
+        <a href="#" class="section-link">
+          All Footwear
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="product-grid product-grid-4">
+
+        <a href="#" class="product-card" style="background:var(--black);">
+          <div class="product-card-img img-placeholder" style="min-height:240px; background:var(--dark-mid);">
+            <span class="product-badge badge-new">Bestseller</span>
+            <svg width="100" height="70" viewBox="0 0 100 70" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.35;">
+              <path d="M5 48 Q25 18 50 14 L70 13 Q88 13 92 32 L95 48 Q97 58 86 60 L8 61 Q3 57 5 48Z" fill="#6b7a5e"/>
+              <rect x="8" y="60" width="86" height="10" rx="4" fill="#4a5240"/>
+              <path d="M50 14 L52 50" stroke="#5a6850" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Mackall Shoe</div>
+            <div class="product-desc">All-terrain rucking &amp; training shoe</div>
+            <div class="product-price-row">
+              <span class="product-price">$160.00</span>
+            </div>
+            <div class="product-colors">
+              <div class="color-dot" style="background:#1a1a1a;"></div>
+              <div class="color-dot" style="background:#5a6050;"></div>
+              <div class="color-dot" style="background:#7a6858;"></div>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card" style="background:var(--black);">
+          <div class="product-card-img img-placeholder" style="min-height:240px; background:var(--dark-mid);">
+            <svg width="90" height="100" viewBox="0 0 90 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.35;">
+              <path d="M8 55 Q20 30 45 22 L60 22 Q75 24 80 45 L83 62 Q83 72 72 74 L12 74 Q6 70 8 55Z" fill="#6b7a5e"/>
+              <rect x="10" y="72" width="72" height="14" rx="5" fill="#4a5240"/>
+              <rect x="35" y="8" width="22" height="16" rx="4" fill="#5a6850"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">MACV-1 Boots</div>
+            <div class="product-desc">Lightweight tactical rucking boot</div>
+            <div class="product-price-row">
+              <span class="product-price">From $155.00</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card" style="background:var(--black);">
+          <div class="product-card-img img-placeholder" style="min-height:240px; background:var(--dark-mid);">
+            <svg width="100" height="65" viewBox="0 0 100 65" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.35;">
+              <path d="M5 42 Q22 12 48 10 L68 10 Q85 12 90 32 L93 44 Q95 54 84 56 L8 57 Q2 53 5 42Z" fill="#6b7a5e"/>
+              <rect x="8" y="56" width="84" height="8" rx="3" fill="#4a5240"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Ballistic Trainers</div>
+            <div class="product-desc">Gym-to-ruck versatility</div>
+            <div class="product-price-row">
+              <span class="product-price">From $145.00</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="product-card" style="background:var(--black);">
+          <div class="product-card-img img-placeholder" style="min-height:240px; background:var(--dark-mid);">
+            <svg width="60" height="80" viewBox="0 0 60 80" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.35;">
+              <rect x="10" y="5" width="40" height="70" rx="6" fill="#6b7a5e"/>
+              <line x1="10" y1="20" x2="50" y2="20" stroke="#4a5240" stroke-width="2"/>
+              <line x1="10" y1="35" x2="50" y2="35" stroke="#4a5240" stroke-width="2"/>
+              <line x1="10" y1="50" x2="50" y2="50" stroke="#4a5240" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="product-card-info">
+            <div class="product-name">Wool Socks</div>
+            <div class="product-desc">Merino wool — built for long rucks</div>
+            <div class="product-price-row">
+              <span class="product-price">$28.00</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ================================================
+         TRIBE / JOIN CTA
+         ================================================ -->
+    <section class="tribe-section" aria-labelledby="tribe-heading">
+      <div class="tribe-inner">
+        <p class="tribe-eyebrow">Membership</p>
+        <h2 class="tribe-heading" id="tribe-heading">Join the GORUCK Tribe</h2>
+        <p class="tribe-body">
+          Earn a monthly patch, get free no-rush shipping on all US orders, and unlock exclusive member deals — every month.
+        </p>
+        <div class="tribe-perks">
+          <div class="tribe-perk">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            Monthly Patch
+          </div>
+          <div class="tribe-perk">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            Free Shipping (USA)
+          </div>
+          <div class="tribe-perk">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+            Member-Only Deals
+          </div>
+        </div>
+        <a href="#" class="btn btn-white btn-lg">Join Now</a>
+      </div>
+    </section>
+
+    <!-- ================================================
+         1% FOR THOSE WHO SERVE
+         ================================================ -->
+    <div class="promo-banner" style="min-height:240px;" aria-label="1% for Those Who Serve">
+      <div class="promo-banner-bg" style="background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);"></div>
+      <div class="promo-banner-overlay" style="background: linear-gradient(90deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.1) 100%);"></div>
+      <div class="promo-banner-content" style="max-width:100%; display:flex; align-items:center; gap:60px; padding:48px 64px; flex-wrap:wrap;">
+        <div style="flex:1; min-width:280px;">
+          <p class="promo-eyebrow">Community Commitment</p>
+          <h2 class="promo-heading" style="font-size:clamp(28px,3vw,44px);">1% for Those Who Serve</h2>
+          <p class="promo-body" style="font-size:14px;">
+            GORUCK donates 1% of annual revenue to nonprofits supporting veterans, first responders, and those who serve their communities.
+          </p>
+        </div>
+        <div style="flex:1; min-width:260px; display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+          <div style="text-align:center; padding:20px; border:1px solid rgba(255,255,255,0.1); border-radius:2px;">
+            <div style="font-family:var(--font-main); font-size:36px; font-weight:900; color:var(--olive-pale);">1%</div>
+            <div style="font-size:12px; color:var(--grey-mid); text-transform:uppercase; letter-spacing:0.1em;">of Revenue</div>
+          </div>
+          <div style="text-align:center; padding:20px; border:1px solid rgba(255,255,255,0.1); border-radius:2px;">
+            <div style="font-family:var(--font-main); font-size:36px; font-weight:900; color:var(--olive-pale);">2008</div>
+            <div style="font-size:12px; color:var(--grey-mid); text-transform:uppercase; letter-spacing:0.1em;">Founded</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================================================
+         EVENTS PROMO
+         ================================================ -->
+    <section class="section" aria-labelledby="events-heading">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="events-heading">GORUCK Events</h2>
+          <p class="section-subtitle">Prove you're capable of more</p>
+        </div>
+        <a href="#" class="section-link">
+          Find an Event
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="events-grid-3" style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px;">
+
+        <div style="position:relative; overflow:hidden; border-radius:2px; min-height:260px; background:linear-gradient(160deg,#2d3528 0%,#1a1f18 100%); display:flex; flex-direction:column; justify-content:flex-end; cursor:pointer; border:1px solid var(--dark-mid);">
+          <div style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.1) 60%);"></div>
+          <div style="position:relative; padding:24px 20px;">
+            <div style="font-family:var(--font-main); font-size:11px; font-weight:800; letter-spacing:0.2em; text-transform:uppercase; color:var(--olive-pale); margin-bottom:6px;">Challenge</div>
+            <div style="font-family:var(--font-main); font-size:22px; font-weight:900; letter-spacing:0.06em; text-transform:uppercase; color:var(--white); margin-bottom:10px;">GORUCK Challenge</div>
+            <p style="font-size:13px; color:var(--grey-light); margin-bottom:14px;">12–15 hours. Team-based. Cadre-led. You'll question yourself. Then you'll finish.</p>
+            <a href="#" class="btn btn-outline-olive btn-sm">Find Dates</a>
+          </div>
+        </div>
+
+        <div style="position:relative; overflow:hidden; border-radius:2px; min-height:260px; background:linear-gradient(160deg,#1e2420 0%,#12180f 100%); display:flex; flex-direction:column; justify-content:flex-end; cursor:pointer; border:1px solid var(--dark-mid);">
+          <div style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.1) 60%);"></div>
+          <div style="position:relative; padding:24px 20px;">
+            <div style="font-family:var(--font-main); font-size:11px; font-weight:800; letter-spacing:0.2em; text-transform:uppercase; color:var(--olive-pale); margin-bottom:6px;">Series</div>
+            <div style="font-family:var(--font-main); font-size:22px; font-weight:900; letter-spacing:0.06em; text-transform:uppercase; color:var(--white); margin-bottom:10px;">City Ruck Series</div>
+            <p style="font-size:13px; color:var(--grey-light); margin-bottom:14px;">5K, 10K, or 15K ruck in cities across the USA. All fitness levels. Earn your patch.</p>
+            <a href="#" class="btn btn-outline-olive btn-sm">Find Dates</a>
+          </div>
+        </div>
+
+        <div style="position:relative; overflow:hidden; border-radius:2px; min-height:260px; background:linear-gradient(160deg,#252820 0%,#161810 100%); display:flex; flex-direction:column; justify-content:flex-end; cursor:pointer; border:1px solid var(--dark-mid);">
+          <div style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.1) 60%);"></div>
+          <div style="position:relative; padding:24px 20px;">
+            <div style="font-family:var(--font-main); font-size:11px; font-weight:800; letter-spacing:0.2em; text-transform:uppercase; color:var(--olive-pale); margin-bottom:6px;">Anti-Virtual</div>
+            <div style="font-family:var(--font-main); font-size:22px; font-weight:900; letter-spacing:0.06em; text-transform:uppercase; color:var(--white); margin-bottom:10px;">In-Person Challenges</div>
+            <p style="font-size:13px; color:var(--grey-light); margin-bottom:14px;">No couch. No screen. Just you, a ruck, and people who showed up.</p>
+            <a href="#" class="btn btn-outline-olive btn-sm">Find Dates</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================================================
+       FOOTER
+       ==================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <div style="font-family:var(--font-main); font-size:22px; font-weight:900; letter-spacing:0.08em; color:var(--white);">GORUCK</div>
+          <p>Built by Special Forces. Made for everyone who wants to be harder to kill and more useful in general.</p>
+          <div class="footer-social">
+            <!-- Instagram -->
+            <a href="#" aria-label="GORUCK on Instagram">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <!-- Facebook -->
+            <a href="#" aria-label="GORUCK on Facebook">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <!-- YouTube -->
+            <a href="#" aria-label="GORUCK on YouTube">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Shop</div>
+          <ul>
+            <li><a href="#">Rucks &amp; Gear</a></li>
+            <li><a href="#">Men's Apparel</a></li>
+            <li><a href="#">Women's Apparel</a></li>
+            <li><a href="#">Footwear</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">USA Built</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Support</div>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Returns &amp; Exchanges</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">SCARS Warranty</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Ambassadors</a></li>
+            <li><a href="#">1% For Those Who Serve</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Newsletter -->
+      <div style="border-bottom:1px solid var(--dark-mid); padding-bottom:40px; margin-bottom:32px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center;">
+        <div>
+          <div style="font-family:var(--font-main); font-size:18px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--white); margin-bottom:6px;">Get the GORUCK Intel</div>
+          <p style="font-size:13px; color:var(--grey-mid);">New products, event announcements, and training tips — no spam, no fluff.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input class="newsletter-input" type="email" placeholder="Your email address" aria-label="Email address">
+          <button class="newsletter-btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2024 GORUCK, LLC. All rights reserved. Jacksonville Beach, FL.</p>
+        <nav class="footer-legal" aria-label="Legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+          <a href="#">Do Not Sell My Info</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>
